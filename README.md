@@ -1,19 +1,23 @@
-# Software Projects
+# mr-cwolf | Software Projects
 
-A curated archive of completed standalone projects by **mr-cwolf**.
+A curated collection of completed, runnable software projects.
 
 ## Projects
 
-### 1. RAVEN Network Sentinel
-A Linux desktop utility for inventorying devices on a private local network, identifying MAC vendors when available, and checking a limited set of common TCP ports. Includes CSV export and a graphical interface.
+### RAVEN Network Sentinel
+A Linux desktop application for inventorying devices on a private local network, resolving hostnames and MAC vendors where possible, checking a limited set of common TCP ports, and exporting results to CSV.
 
-Path: `projects/raven-network-sentinel/`
+- Source: [projects/raven-network-sentinel](projects/raven-network-sentinel/)
+- Requirements: Python 3, Tkinter, Scapy, psutil, manuf
+- Safety: intended only for networks you own or are explicitly authorized to administer.
 
-### 2. GALAXY WARE: NOVA FRONTIER
-An asset-free Python/Pygame arcade space shooter with five ships, unlockable weapons, upgrades, enemy waves, boss encounters, effects, pause/menu screens, and persistent save data.
+### GALAXY WARE: NOVA FRONTIER
+An asset-free 2D arcade space shooter made with Python and Pygame. Includes a ship hangar, weapons arsenal, upgrades, enemy sectors, boss encounters, power-ups, persistent progress, and keyboard/mouse controls.
 
-Path: `projects/galaxy-ware-nova-frontier/`
+- Source: [projects/galaxy-ware-nova-frontier](projects/galaxy-ware-nova-frontier/)
+- Requirements: Python 3.10+, Pygame 2.5+
+- Linux packaging helper: [build_galaxy_ware_linux.sh](projects/galaxy-ware-nova-frontier/build_galaxy_ware_linux.sh)
 
-## Development status
+## Quality note
 
-These are complete playable/usable project snapshots, not claims of production certification or exhaustive testing. See each project README for setup and scope. Only scan networks you own or are authorized to administer.
+These are development releases with runnable source and setup instructions. They have not been independently audited or exhaustively tested on every system. Review each README for requirements and limitations.
