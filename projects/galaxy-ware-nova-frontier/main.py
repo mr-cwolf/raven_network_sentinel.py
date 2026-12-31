@@ -998,3 +998,23 @@ while running:
     elif game_state == "paused":
         draw_game()
         draw_overlay("PAUSED", "Your pilot is on a coffee break.", CYAN,
+                     "P / ESC resume     •     ENTER / M menu")
+    elif game_state == "gameover":
+        draw_overlay("SIGNAL LOST", f"Score {score:,}  •  Sector {sector}  •  Credits {save_data['credits']}", RED)
+    elif game_state == "victory":
+        draw_overlay("FRONTIER CONQUERED", f"30 sectors cleared  •  Final score {score:,}", GOLD)
+
+    if screen_shake > 0 and game_state == "game":
+        # Small offset effect without creating an unbounded surface stack.
+        frame = screen.copy()
+        offset = (random.randint(-int(screen_shake), int(screen_shake)),
+                  random.randint(-int(screen_shake), int(screen_shake)))
+        screen.fill(BLACK)
+        screen.blit(frame, offset)
+
+    draw_notice()
+    pygame.display.flip()
+
+save_game()
+pygame.quit()
+sys.exit()
